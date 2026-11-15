@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="212 160 600 600" width="600" height="600">
+  <defs>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#F2B24E" stop-opacity="0.55"/>
+      <stop offset="0.35" stop-color="#E9A647" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#E9A647" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="flame" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E8962E"/>
+      <stop offset="0.5" stop-color="#F6C46A"/>
+      <stop offset="1" stop-color="#FFF1CC"/>
+    </linearGradient>
+    <linearGradient id="core" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF8E8" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FFFBF0" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C8915A"/>
+      <stop offset="1" stop-color="#6E4528"/>
+    </linearGradient>
+    <style>
+      .halo{transform-origin:512px 470px;animation:breathe 6s ease-in-out infinite}
+      .fl{transform-origin:512px 600px;animation:flick 3.2s ease-in-out infinite}
+      @keyframes breathe{0%,100%{opacity:.85;transform:scale(1)}50%{opacity:1;transform:scale(1.06)}}
+      @keyframes flick{0%,100%{transform:scale(1,1) skewX(0)}30%{transform:scale(.98,1.03) skewX(-1.5deg)}60%{transform:scale(1.01,.98) skewX(1deg)}}
+      @media (prefers-reduced-motion: reduce){.halo,.fl{animation:none}}
+    </style>
+  </defs>
+  <circle class="halo" cx="512" cy="470" r="290" fill="url(#halo)"/>
+  <g transform="translate(512 500) scale(1.18) translate(-512 -484)">
+    <g class="fl">
+      <path d="M512 268 C 470 340, 418 410, 422 488 C 426 556, 466 600, 512 604 C 558 600, 598 556, 602 488 C 606 410, 554 340, 512 268 Z" fill="url(#flame)"/>
+      <path d="M512 420 C 492 460, 478 500, 482 536 C 486 566, 498 584, 512 586 C 526 584, 538 566, 542 536 C 546 500, 532 460, 512 420 Z" fill="url(#core)"/>
+    </g>
+    <rect x="506" y="590" width="12" height="34" rx="4" fill="#3A2614"/>
+    <path d="M392 640 C 392 624, 632 624, 632 640 C 632 676, 572 700, 512 700 C 452 700, 392 676, 392 640 Z" fill="url(#brass)"/>
+    <ellipse cx="512" cy="636" rx="120" ry="16" fill="#E0B07A" opacity="0.55"/>
+  </g>
+</svg>
