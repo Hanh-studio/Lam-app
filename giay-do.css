@@ -1,0 +1,39 @@
+/* Lam – nền giấy dó ngà (Hạnh duyệt 04/12/2026). Nạp SAU style.css. */
+/* ===== NỀN GIẤY DÓ NGÀ (Hạnh chọn 04/12) ===== */
+html,body{background:#EFE6D2}
+.lamweb{--bg:#EFE6D2;--surface:#F7F0E1;--line:#D6C9AC;--ink:#1E1A14;--soft:#3E3A30;--muted:#6E6452;
+ background-color:#EFE6D2;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .42 0 0 0 0 .32 0 0 0 0 .18 0 0 0 .10 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E"),radial-gradient(ellipse 700px 500px at 80% 320px,rgba(210,150,70,.18),rgba(210,150,70,0) 70%)}
+.feat{background:rgba(247,240,225,.88);border:1px solid #DDD1B6}
+/* bóng đổ điện thoại + bìa: nâu ấm thay cho xanh than */
+.phone,.cphone{box-shadow:0 26px 54px rgba(92,58,22,.30),0 8px 18px rgba(92,58,22,.16)}
+.cv3{box-shadow:0 12px 26px rgba(92,58,22,.26)}
+/* dải bìa trên nền ngà: bìa có bóng đổ ấm để nổi khỏi giấy */
+.cv img{box-shadow:0 10px 22px rgba(60,40,15,.28),0 0 0 1px rgba(60,40,15,.10)}
+/* khối Hồn bướm mơ tiên: nền ngà, quầng sáng ấm mềm sau điện thoại */
+.sec:has(.showcase) .cstage{background:radial-gradient(ellipse 300px 280px at 50% 50%,rgba(232,170,80,.22),rgba(232,170,80,0) 70%)}
+/* nến cuối trang: nền ngà, chỉ một quầng sáng vàng mềm sau nến */
+.cta-end{background-image:radial-gradient(ellipse 300px 240px at 50% 110px,rgba(232,170,80,.30),rgba(232,170,80,0) 70%)}
+.cta-end .lamp{filter:drop-shadow(0 0 28px rgba(255,190,100,.55))}
+.plan.member{background:linear-gradient(160deg,#F3E2B4 0%,#F3EAD6 60%)}
+/* nút tải + nút hành động: to hơn, cách nhau rõ, có hover/bấm */
+.home .badges{gap:16px}
+.home .badge{min-height:54px;padding:0 22px 0 18px;gap:12px;font-size:16px;transition:transform .18s ease,box-shadow .18s ease,background-color .18s ease;cursor:pointer}
+.home .badge svg{width:24px;height:24px}
+.home .badge small{font-size:12px}
+.btn{min-height:52px;padding:0 24px;transition:transform .18s ease,box-shadow .18s ease,background-color .18s ease;cursor:pointer}
+.home .badge:hover,.btn:hover{transform:translateY(-2px)}
+.home .badge:active,.btn:active{transform:translateY(0) scale(.97);transition-duration:.06s}
+.home .badge:focus-visible,.btn:focus-visible{outline:2px solid #D2B260;outline-offset:3px}
+.home .badge:hover,.btn:hover{background:#24343A;box-shadow:0 10px 22px rgba(92,58,22,.28)}
+.home .badge:active,.btn:active{box-shadow:0 3px 8px rgba(92,58,22,.25)}
+/* khoảng cách bìa – tên truyện trong dải bìa */
+.cv figcaption{margin-top:14px}
+
+@media (max-width:859px){
+/* bản điện thoại: 2 nút tải vừa một hàng, quầng sáng đặt sau điện thoại */
+.home .badges{gap:12px}
+.home .badge{padding:0 14px 0 12px;gap:9px;font-size:15px}
+.home .badge svg{width:22px;height:22px}
+
+.home .lamweb, .lamweb.home{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .42 0 0 0 0 .32 0 0 0 0 .18 0 0 0 .10 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E"),radial-gradient(ellipse 360px 420px at 55% 1000px,rgba(210,150,70,.20),rgba(210,150,70,0) 70%)}
+}
